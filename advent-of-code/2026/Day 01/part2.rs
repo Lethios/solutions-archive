@@ -25,7 +25,7 @@ fn part2(input: &str) -> u32 {
     let Reverse((_, b)) = heap.pop().unwrap();
     let Reverse((_, c)) = heap.pop().unwrap();
 
-    return a * b * c;
+    a * b * c
 }
 
 fn main() {
