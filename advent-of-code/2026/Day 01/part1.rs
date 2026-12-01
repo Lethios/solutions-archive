@@ -20,7 +20,7 @@ fn part1(input: &str) -> u32 {
         heap.push((v, k));
     }
 
-    return heap.pop().unwrap().1 * heap.pop().unwrap().1 * heap.pop().unwrap().1;
+    heap.pop().unwrap().1 * heap.pop().unwrap().1 * heap.pop().unwrap().1
 }
 
 fn main() {
